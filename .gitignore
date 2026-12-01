@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+
+# YOLO prediction outputs
+runs/
+
+# Model weights
+*.pt
+
+.DS_Store
